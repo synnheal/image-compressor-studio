@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# Image Compressor Studio
 
-First, run the development server:
+**Compress, resize, crop, and compare images — entirely client-side.**
+
+*Compressez, redimensionnez, recadrez et comparez vos images — entierement cote client.*
+
+[English](#english) | [Francais](#francais)
+
+</div>
+
+---
+
+## English
+
+### What is Image Compressor Studio?
+
+Image Compressor Studio is a browser-based image optimization tool. Drop your images, tweak compression settings, crop or resize, then export optimized files — all without uploading anything to a server. Compare before/after quality with a built-in slider.
+
+### Features
+
+- **Drag & Drop Upload** — Drop single or multiple images at once
+- **Batch Processing** — Compress entire folders of images in a queue
+- **Real-time Preview** — See compression results instantly
+- **Before/After Slider** — Visual side-by-side quality comparison
+- **Crop & Resize** — Built-in editor for quick adjustments
+- **Multiple Formats** — Support for JPEG, PNG, WebP output
+- **Size Estimation** — See estimated file size before exporting
+- **ZIP Export** — Download all optimized images as a single archive
+- **Dark / Light Mode** — Theme toggle
+- **Bilingual UI** — Full English & French interface
+
+### Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Framework | Next.js 16 (App Router) |
+| Language | TypeScript |
+| UI | Tailwind CSS 4 + shadcn/ui + Radix UI |
+| State | Zustand |
+| Image Processing | Canvas API |
+| Archive | JSZip + FileSaver |
+| i18n | next-intl |
+
+### Getting Started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Francais
 
-## Learn More
+### Qu'est-ce que Image Compressor Studio ?
 
-To learn more about Next.js, take a look at the following resources:
+Image Compressor Studio est un outil d'optimisation d'images dans le navigateur. Deposez vos images, ajustez les parametres de compression, recadrez ou redimensionnez, puis exportez les fichiers optimises — le tout sans envoyer quoi que ce soit a un serveur. Comparez la qualite avant/apres avec un curseur integre.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Fonctionnalites
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Upload par Glisser-Deposer** — Deposez une ou plusieurs images a la fois
+- **Traitement par Lot** — Compressez des dossiers entiers en file d'attente
+- **Apercu en Temps Reel** — Voyez les resultats de compression instantanement
+- **Curseur Avant/Apres** — Comparaison visuelle cote a cote
+- **Recadrage et Redimensionnement** — Editeur integre pour les ajustements rapides
+- **Formats Multiples** — Support JPEG, PNG, WebP en sortie
+- **Estimation de Taille** — Taille estimee avant export
+- **Export ZIP** — Telechargez toutes les images optimisees en une archive
+- **Mode Sombre / Clair** — Bascule de theme
+- **Interface Bilingue** — Anglais et francais complets
 
-## Deploy on Vercel
+### Demarrage Rapide
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm install
+npm run dev
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Ouvrez [http://localhost:3000](http://localhost:3000).
+
+---
+
+<div align="center">
+
+**Built with Next.js, TypeScript & Tailwind CSS**
+
+</div>
