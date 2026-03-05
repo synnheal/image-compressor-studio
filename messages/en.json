@@ -1,0 +1,92 @@
+{
+  "common": {
+    "appName": "Image Compressor Studio",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "home": {
+    "title": "Image Compressor Studio",
+    "subtitle": "Convert, compress & optimize your images — 100% client-side",
+    "dropHere": "Drop your images here",
+    "or": "or",
+    "browse": "Browse files",
+    "supportedFormats": "Supports PNG, JPG, WebP",
+    "openStudio": "Open Studio",
+    "features": {
+      "convert": "Convert to WebP / AVIF",
+      "resize": "Resize & Crop",
+      "batch": "Batch processing",
+      "compare": "Before / After comparison",
+      "privacy": "100% offline & private"
+    }
+  },
+  "studio": {
+    "gallery": "Gallery",
+    "settings": "Settings",
+    "preview": "Preview",
+    "noImages": "No images loaded",
+    "dropToAdd": "Drop images here or click to add",
+    "selected": "{count} selected",
+    "selectAll": "Select all",
+    "deselectAll": "Deselect all",
+    "removeSelected": "Remove selected",
+    "clearAll": "Clear all"
+  },
+  "settings": {
+    "format": "Output format",
+    "quality": "Quality",
+    "qualityValue": "{value}%",
+    "resize": "Resize",
+    "width": "Width",
+    "height": "Height",
+    "keepRatio": "Keep aspect ratio",
+    "presets": "Presets",
+    "crop": "Crop",
+    "aspectRatio": "Aspect ratio",
+    "free": "Free",
+    "applyCrop": "Apply crop",
+    "resetCrop": "Reset crop"
+  },
+  "presets": {
+    "webpBalanced": "WebP Balanced",
+    "webpMax": "WebP Max Compression",
+    "avifHigh": "AVIF High Quality",
+    "losslessPng": "Lossless PNG"
+  },
+  "batch": {
+    "convertAll": "Convert All",
+    "downloadSelected": "Download Selected",
+    "downloadAll": "Download All",
+    "processing": "Processing...",
+    "progress": "{done}/{total} completed",
+    "converting": "Converting {name}..."
+  },
+  "compare": {
+    "title": "Comparison",
+    "before": "Before",
+    "after": "After",
+    "sideBySide": "Side by side",
+    "slider": "Slider",
+    "original": "Original",
+    "compressed": "Compressed",
+    "saved": "Saved: {percent}% ({originalSize} → {newSize})",
+    "totalSaved": "Total saved: {percent}% ({size})"
+  },
+  "export": {
+    "title": "Export",
+    "exportZip": "Export as ZIP",
+    "preparing": "Preparing ZIP...",
+    "done": "Download ready!",
+    "fileName": "compressed-images.zip"
+  },
+  "errors": {
+    "unsupportedFormat": "Unsupported format: {format}",
+    "imageTooLarge": "Image too large (max {max}MB)",
+    "decodeFailed": "Failed to decode image",
+    "avifNotSupported": "AVIF is not supported by your browser",
+    "processingFailed": "Processing failed for {name}"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "common": {
+    "appName": "Image Compressor Studio",
+    "language": "Langue",
+    "theme": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  },
+  "home": {
+    "title": "Image Compressor Studio",
+    "subtitle": "Convertissez, compressez et optimisez vos images — 100% côté client",
+    "dropHere": "Déposez vos images ici",
+    "or": "ou",
+    "browse": "Parcourir les fichiers",
+    "supportedFormats": "Supporte PNG, JPG, WebP",
+    "openStudio": "Ouvrir le Studio",
+    "features": {
+      "convert": "Conversion WebP / AVIF",
+      "resize": "Redimensionner et recadrer",
+      "batch": "Traitement par lot",
+      "compare": "Comparaison avant / après",
+      "privacy": "100% hors-ligne et privé"
+    }
+  },
+  "studio": {
+    "gallery": "Galerie",
+    "settings": "Paramètres",
+    "preview": "Aperçu",
+    "noImages": "Aucune image chargée",
+    "dropToAdd": "Déposez des images ici ou cliquez pour ajouter",
+    "selected": "{count} sélectionné(s)",
+    "selectAll": "Tout sélectionner",
+    "deselectAll": "Tout désélectionner",
+    "removeSelected": "Supprimer la sélection",
+    "clearAll": "Tout effacer"
+  },
+  "settings": {
+    "format": "Format de sortie",
+    "quality": "Qualité",
+    "qualityValue": "{value}%",
+    "resize": "Redimensionner",
+    "width": "Largeur",
+    "height": "Hauteur",
+    "keepRatio": "Garder les proportions",
+    "presets": "Préréglages",
+    "crop": "Recadrer",
+    "aspectRatio": "Ratio",
+    "free": "Libre",
+    "applyCrop": "Appliquer le recadrage",
+    "resetCrop": "Réinitialiser"
+  },
+  "presets": {
+    "webpBalanced": "WebP Équilibré",
+    "webpMax": "WebP Compression Max",
+    "avifHigh": "AVIF Haute Qualité",
+    "losslessPng": "PNG Sans perte"
+  },
+  "batch": {
+    "convertAll": "Tout convertir",
+    "downloadSelected": "Télécharger la sélection",
+    "downloadAll": "Tout télécharger",
+    "processing": "Traitement en cours...",
+    "progress": "{done}/{total} terminé(s)",
+    "converting": "Conversion de {name}..."
+  },
+  "compare": {
+    "title": "Comparaison",
+    "before": "Avant",
+    "after": "Après",
+    "sideBySide": "Côte à côte",
+    "slider": "Curseur",
+    "original": "Original",
+    "compressed": "Compressé",
+    "saved": "Économisé : {percent}% ({originalSize} → {newSize})",
+    "totalSaved": "Total économisé : {percent}% ({size})"
+  },
+  "export": {
+    "title": "Export",
+    "exportZip": "Exporter en ZIP",
+    "preparing": "Préparation du ZIP...",
+    "done": "Téléchargement prêt !",
+    "fileName": "images-compressees.zip"
+  },
+  "errors": {
+    "unsupportedFormat": "Format non supporté : {format}",
+    "imageTooLarge": "Image trop volumineuse (max {max}Mo)",
+    "decodeFailed": "Échec du décodage de l'image",
+    "avifNotSupported": "AVIF n'est pas supporté par votre navigateur",
+    "processingFailed": "Échec du traitement de {name}"
+  }
+}
