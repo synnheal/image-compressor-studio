@@ -1,25 +1,26 @@
 <div align="center">
 
-# Image Compressor Studio
+# 🖼️ Image Compressor Studio
 
-**Compress, resize, crop, and compare images — entirely client-side.**
+### *Compress, resize, crop, and compare images — entirely client-side.*
 
-*Compressez, redimensionnez, recadrez et comparez vos images — entierement cote client.*
+**English** · [🇫🇷 Français](README.fr.md)
 
-[English](#english) | [Francais](#francais)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Client-side](https://img.shields.io/badge/100%25-client--side-FF3D00?style=flat-square)
 
 </div>
 
 ---
 
-## English
 
-### What is Image Compressor Studio?
+## 📖 What is Image Compressor Studio?
 
 Image Compressor Studio is a browser-based image optimization tool. Drop your images, tweak compression settings, crop or resize, then export optimized files — all without uploading anything to a server. Compare before/after quality with a built-in slider.
 
-### Features
-
+## ✨ Features
 - **Drag & Drop Upload** — Drop single or multiple images at once
 - **Batch Processing** — Compress entire folders of images in a queue
 - **Real-time Preview** — See compression results instantly
@@ -31,8 +32,7 @@ Image Compressor Studio is a browser-based image optimization tool. Drop your im
 - **Dark / Light Mode** — Theme toggle
 - **Bilingual UI** — Full English & French interface
 
-### Tech Stack
-
+## 🧰 Tech stack
 | Layer | Technology |
 |-------|-----------|
 | Framework | Next.js 16 (App Router) |
@@ -43,8 +43,7 @@ Image Compressor Studio is a browser-based image optimization tool. Drop your im
 | Archive | JSZip + FileSaver |
 | i18n | next-intl |
 
-### Getting Started
-
+## 🚀 Getting started
 ```bash
 npm install
 npm run dev
@@ -52,40 +51,15 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
----
-
-## Francais
-
-### Qu'est-ce que Image Compressor Studio ?
-
-Image Compressor Studio est un outil d'optimisation d'images dans le navigateur. Deposez vos images, ajustez les parametres de compression, recadrez ou redimensionnez, puis exportez les fichiers optimises — le tout sans envoyer quoi que ce soit a un serveur. Comparez la qualite avant/apres avec un curseur integre.
-
-### Fonctionnalites
-
-- **Upload par Glisser-Deposer** — Deposez une ou plusieurs images a la fois
-- **Traitement par Lot** — Compressez des dossiers entiers en file d'attente
-- **Apercu en Temps Reel** — Voyez les resultats de compression instantanement
-- **Curseur Avant/Apres** — Comparaison visuelle cote a cote
-- **Recadrage et Redimensionnement** — Editeur integre pour les ajustements rapides
-- **Formats Multiples** — Support JPEG, PNG, WebP en sortie
-- **Estimation de Taille** — Taille estimee avant export
-- **Export ZIP** — Telechargez toutes les images optimisees en une archive
-- **Mode Sombre / Clair** — Bascule de theme
-- **Interface Bilingue** — Anglais et francais complets
-
-### Demarrage Rapide
-
-```bash
-npm install
-npm run dev
-```
-
-Ouvrez [http://localhost:3000](http://localhost:3000).
 
 ---
 
 <div align="center">
+<sub>
 
-**Built with Next.js, TypeScript & Tailwind CSS**
+Built with care by <b><a href="https://nathanfernandes.fr">Nathan Fernandes</a></b> — Founder of SYNN-IA · Dijon, France
 
+🌐 <a href="https://nathanfernandes.fr">Portfolio</a> · 💼 <a href="https://www.linkedin.com/in/nathan-fernandes-a5793b377/">LinkedIn</a> · 🐙 <a href="https://github.com/SynnIA">GitHub</a>
+
+</sub>
 </div>
